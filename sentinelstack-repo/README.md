@@ -19,6 +19,10 @@ https://github.com/user-attachments/assets/cde68593-5466-4aaa-b11c-ac2f3a1a0d3d
 - **Incident management:** SOCFortress CoPilot
 - **Supporting services:** VirusTotal, Velociraptor, InfluxDB, Telegraf, Grafana, MinIO
 
+
+## Detection pipeline
+![Detection pipeline](docs/detection-pipeline.png)
+
 ## Tested attacks
 | Attack | Tool | Rules | Response |
 |---|---|---|---|
