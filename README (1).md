@@ -5,7 +5,11 @@ An open-source SOC platform built on SOCFortress CoPilot, as my end-of-studies p
 > Documentation and demo only. The original deployment files are no longer available.
 
 ## Demo
-<video controls src="demo-github-2.mp4" title="Title"></video>
+
+
+https://github.com/user-attachments/assets/75bb99f7-f420-4690-acf5-d07059c51898
+
+
 ## Architecture
 ![Architecture and workflow](docs/architecture.png)
 
