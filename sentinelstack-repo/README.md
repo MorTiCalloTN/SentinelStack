@@ -5,7 +5,11 @@ An open-source SOC platform built on SOCFortress CoPilot, as my final-year proje
 > Documentation and demo only. The original deployment files are no longer available.
 
 ## Demo
-VIDEO_HERE
+
+
+https://github.com/user-attachments/assets/cde68593-5466-4aaa-b11c-ac2f3a1a0d3d
+
+
 
 ## Architecture
 ![Architecture and workflow](docs/architecture.png)
@@ -26,7 +30,17 @@ VIDEO_HERE
 ## Files
 - [Custom Wazuh rules](detections/local_rules.xml)
 - [iptables commands](detections/iptables.sh)
-- [Full report](docs/report.pdf)
+- [Full report](docs/report.pdf) Full report is on Request !
 
 ## Credits
-[SOCFortress CoPilot](https://github.com/socfortress/CoPilot), Wazuh, Graylog, OpenSearch, Velociraptor and Grafana.
+This project integrates these tools, which belong to their respective owners:
+
+- [SOCFortress CoPilot](https://github.com/socfortress/CoPilot): incident management
+- [Wazuh](https://wazuh.com): detection and response
+- [Graylog](https://graylog.org) and [OpenSearch](https://opensearch.org): log processing and storage
+- [Velociraptor](https://docs.velociraptor.app): endpoint forensics
+- [VirusTotal](https://www.virustotal.com): threat intelligence
+- [InfluxDB and Telegraf](https://www.influxdata.com), [Grafana](https://grafana.com): monitoring and dashboards
+- [MinIO](https://min.io): artifact storage
+
+Attack testing used Hydra, hping3, Metasploit (msfvenom), sqlmap and DVWA.
