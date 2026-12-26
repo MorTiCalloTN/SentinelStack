@@ -1,6 +1,6 @@
 # SentinelStack
 
-An open-source SOC platform built on SOCFortress CoPilot, as my final-year project at IRS Technologie (FS Sfax).
+An open-source SOC platform built on SOCFortress CoPilot, as my End-Of-Studies project at IRS Technologie (FS Sfax).
 
 > Documentation and demo only. The original deployment files are no longer available.
 
