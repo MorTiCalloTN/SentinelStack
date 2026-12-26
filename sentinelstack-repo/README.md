@@ -34,7 +34,7 @@ https://github.com/user-attachments/assets/cde68593-5466-4aaa-b11c-ac2f3a1a0d3d
 ## Files
 - [Custom Wazuh rules](detections/local_rules.xml)
 - [iptables commands](detections/iptables.sh)
-- [Full report](docs/report.pdf) Full report is on Request !
+- [Full report](docs/report.pdf) Full report is available on Request !
 
 ## Credits
 This project integrates these tools, which belong to their respective owners:
